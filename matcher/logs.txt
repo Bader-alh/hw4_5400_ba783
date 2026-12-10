@@ -1,0 +1,92 @@
+2026-12-09 19:03:23,569 INFO Starting exact on data\annotated-index-train.tsv
+2026-12-09 19:03:24,021 INFO exact scored 250,000 name pairs
+2026-12-09 19:03:24,455 INFO exact scored 500,000 name pairs
+2026-12-09 19:03:24,892 INFO exact scored 750,000 name pairs
+2026-12-09 19:03:25,337 INFO exact scored 1,000,000 name pairs
+2026-12-09 19:03:25,760 INFO exact scored 1,250,000 name pairs
+2026-12-09 19:03:26,196 INFO exact scored 1,500,000 name pairs
+2026-12-09 19:03:26,645 INFO exact scored 1,750,000 name pairs
+2026-12-09 19:03:27,068 INFO exact scored 2,000,000 name pairs
+2026-12-09 19:03:27,068 INFO Finished exact on data\annotated-index-train.tsv (2,000,000 name pairs)
+2026-12-09 19:03:27,216 INFO Starting exact on data\annotated-index-test.tsv
+2026-12-09 19:03:27,654 INFO exact scored 250,000 name pairs
+2026-12-09 19:03:28,075 INFO exact scored 500,000 name pairs
+2026-12-09 19:03:28,075 INFO Finished exact on data\annotated-index-test.tsv (500,000 name pairs)
+2026-12-09 19:03:28,106 INFO exact held-out metrics: {'precision': 1.0, 'recall': 0.12598425196850394, 'f1': 0.22377622377622378}
+2026-12-09 19:03:28,106 INFO Starting jaccard on data\annotated-index-train.tsv
+2026-12-09 19:03:28,898 INFO jaccard scored 250,000 name pairs
+2026-12-09 19:03:29,664 INFO jaccard scored 500,000 name pairs
+2026-12-09 19:03:30,426 INFO jaccard scored 750,000 name pairs
+2026-12-09 19:03:31,214 INFO jaccard scored 1,000,000 name pairs
+2026-12-09 19:03:31,983 INFO jaccard scored 1,250,000 name pairs
+2026-12-09 19:03:32,744 INFO jaccard scored 1,500,000 name pairs
+2026-12-09 19:03:33,607 INFO jaccard scored 1,750,000 name pairs
+2026-12-09 19:03:34,468 INFO jaccard scored 2,000,000 name pairs
+2026-12-09 19:03:34,469 INFO Finished jaccard on data\annotated-index-train.tsv (2,000,000 name pairs)
+2026-12-09 19:03:35,358 INFO Selected jaccard threshold 0.736842105263
+2026-12-09 19:03:35,876 INFO Starting jaccard on data\annotated-index-test.tsv
+2026-12-09 19:03:36,752 INFO jaccard scored 250,000 name pairs
+2026-12-09 19:03:37,602 INFO jaccard scored 500,000 name pairs
+2026-12-09 19:03:37,602 INFO Finished jaccard on data\annotated-index-test.tsv (500,000 name pairs)
+2026-12-09 19:03:37,636 INFO jaccard held-out metrics: {'precision': 0.4262295081967213, 'recall': 0.4094488188976378, 'f1': 0.41767068273092367}
+2026-12-09 19:03:37,637 INFO Starting levenshtein on data\annotated-index-train.tsv
+2026-12-09 19:03:38,204 INFO levenshtein scored 250,000 name pairs
+2026-12-09 19:03:38,832 INFO levenshtein scored 500,000 name pairs
+2026-12-09 19:03:39,453 INFO levenshtein scored 750,000 name pairs
+2026-12-09 19:03:40,107 INFO levenshtein scored 1,000,000 name pairs
+2026-12-09 19:03:40,802 INFO levenshtein scored 1,250,000 name pairs
+2026-12-09 19:03:41,388 INFO levenshtein scored 1,500,000 name pairs
+2026-12-09 19:03:42,025 INFO levenshtein scored 1,750,000 name pairs
+2026-12-09 19:03:42,628 INFO levenshtein scored 2,000,000 name pairs
+2026-12-09 19:03:42,628 INFO Finished levenshtein on data\annotated-index-train.tsv (2,000,000 name pairs)
+2026-12-09 19:03:42,931 INFO Selected levenshtein threshold 0.645161290323
+2026-12-09 19:03:43,060 INFO Starting levenshtein on data\annotated-index-test.tsv
+2026-12-09 19:03:43,640 INFO levenshtein scored 250,000 name pairs
+2026-12-09 19:03:44,272 INFO levenshtein scored 500,000 name pairs
+2026-12-09 19:03:44,274 INFO Finished levenshtein on data\annotated-index-test.tsv (500,000 name pairs)
+2026-12-09 19:03:44,308 INFO levenshtein held-out metrics: {'precision': 0.5632183908045977, 'recall': 0.3858267716535433, 'f1': 0.45794392523364486}
+2026-12-09 19:03:47,163 INFO Fitting TF-IDF on 10,121 distinct training strings
+2026-12-09 19:03:47,502 INFO Starting tfidf on data\annotated-index-train.tsv
+2026-12-09 19:03:48,121 INFO tfidf scored 250,000 name pairs
+2026-12-09 19:03:48,661 INFO tfidf scored 500,000 name pairs
+2026-12-09 19:03:49,228 INFO tfidf scored 750,000 name pairs
+2026-12-09 19:03:49,786 INFO tfidf scored 1,000,000 name pairs
+2026-12-09 19:03:50,411 INFO tfidf scored 1,250,000 name pairs
+2026-12-09 19:03:51,114 INFO tfidf scored 1,500,000 name pairs
+2026-12-09 19:03:51,660 INFO tfidf scored 1,750,000 name pairs
+2026-12-09 19:03:52,235 INFO tfidf scored 2,000,000 name pairs
+2026-12-09 19:03:52,236 INFO Finished tfidf on data\annotated-index-train.tsv (2,000,000 name pairs)
+2026-12-09 19:04:01,400 INFO Selected tfidf threshold 0.500180218498
+2026-12-09 19:04:01,535 INFO Starting tfidf on data\annotated-index-test.tsv
+2026-12-09 19:04:02,130 INFO tfidf scored 250,000 name pairs
+2026-12-09 19:04:02,680 INFO tfidf scored 500,000 name pairs
+2026-12-09 19:04:02,681 INFO Finished tfidf on data\annotated-index-test.tsv (500,000 name pairs)
+2026-12-09 19:04:02,716 INFO tfidf held-out metrics: {'precision': 0.8018867924528302, 'recall': 0.6692913385826772, 'f1': 0.7296137339055794}
+2026-12-09 19:04:02,720 INFO Starting jaro-winkler on data\annotated-index-train.tsv
+2026-12-09 19:04:03,444 INFO jaro-winkler scored 250,000 name pairs
+2026-12-09 19:04:04,038 INFO jaro-winkler scored 500,000 name pairs
+2026-12-09 19:04:04,605 INFO jaro-winkler scored 750,000 name pairs
+2026-12-09 19:04:05,209 INFO jaro-winkler scored 1,000,000 name pairs
+2026-12-09 19:04:05,767 INFO jaro-winkler scored 1,250,000 name pairs
+2026-12-09 19:04:06,441 INFO jaro-winkler scored 1,500,000 name pairs
+2026-12-09 19:04:07,104 INFO jaro-winkler scored 1,750,000 name pairs
+2026-12-09 19:04:07,681 INFO jaro-winkler scored 2,000,000 name pairs
+2026-12-09 19:04:07,682 INFO Finished jaro-winkler on data\annotated-index-train.tsv (2,000,000 name pairs)
+2026-12-09 19:04:08,040 INFO Selected jaro-winkler threshold 0.87969348659
+2026-12-09 19:04:08,158 INFO Starting jaro-winkler on data\annotated-index-test.tsv
+2026-12-09 19:04:08,778 INFO jaro-winkler scored 250,000 name pairs
+2026-12-09 19:04:09,396 INFO jaro-winkler scored 500,000 name pairs
+2026-12-09 19:04:09,396 INFO Finished jaro-winkler on data\annotated-index-test.tsv (500,000 name pairs)
+2026-12-09 19:04:09,427 INFO jaro-winkler held-out metrics: {'precision': 0.5257731958762887, 'recall': 0.4015748031496063, 'f1': 0.45535714285714285}
+2026-12-09 19:04:20,448 INFO Benchmark run 1: serial 0.737s, 4 workers 2.487s
+2026-12-09 19:04:23,813 INFO Benchmark run 2: serial 0.862s, 4 workers 2.494s
+2026-12-09 19:04:27,021 INFO Benchmark run 3: serial 0.756s, 4 workers 2.443s
+2026-12-09 19:04:27,062 INFO Multiprocessing benchmark: {'pairs': 500000, 'workers': 4, 'serial_seconds': [0.737380700000358, 0.8622870999997758, 0.7562682999996468], 'parallel_seconds': [2.4871076999997968, 2.4937042999999903, 2.4432131999992635], 'median_serial_seconds': 0.7562682999996468, 'median_parallel_seconds': 2.4871076999997968, 'speedup': 0.3040754125765075}
+Expected failure test: TF-IDF n-gram range 0 to 4 
+usage: main.py [-h] [--split | --experiment | --benchmark] [-f FILE]
+               [-s {exact,jaccard,levenshtein,tfidf,jaro-winkler}] [-e]
+               [-o OUTPUT] [--threshold THRESHOLD] [--ngram-range MIN MAX]
+               [--train TRAIN] [--test TEST] [--index INDEX]
+               [--queries QUERIES] [--seed SEED] [--plots PLOTS]
+               [--log-file LOG_FILE] [--workers WORKERS] [--pairs PAIRS]
+main.py: error: [Errno 13] Permission denied: 'C:\\Users\\alhod\\Downloads\\ba783_hw4_5400\\matcher\\logs.txt'

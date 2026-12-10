@@ -1,0 +1,11 @@
+name: dsan5400-matcher
+channels:
+  - conda-forge
+dependencies:
+  - python=3.12
+  - pip
+  - matplotlib>=3.7,<4
+  - numpy>=1.24,<3
+  - rapidfuzz>=3,<4
+  - scikit-learn>=1.3,<2
+  - pytest>=7,<10
